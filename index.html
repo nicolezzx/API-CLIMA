@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projeto Clima</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Leaflet (Mapa) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>🌤️ Projeto Clima</h1>
+
+
+<div class="pesquisa">
+
+<input 
+id="cidade"
+type="text"
+placeholder="Digite uma cidade">
+
+
+<button onclick="buscarClima()">
+Buscar
+</button>
+
+</div>
+
+
+
+<p id="aviso"></p>
+
+
+
+<div id="resultado">
+
+
+<h2 id="cidadeNome"></h2>
+
+
+<img id="imagemClima">
+
+
+<h3 id="temperatura"></h3>
+
+
+<p id="descricao"></p>
+
+
+<p id="vento"></p>
+
+
+</div>
+
+
+
+<div id="mapa"></div>
+
+
+
+</div>
+
+
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
